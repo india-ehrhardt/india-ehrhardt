@@ -1,16 +1,47 @@
-## Hi there 👋
 
-<!--
-**india-ehrhardt/india-ehrhardt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm India Ehrhardt
 
-Here are some ideas to get you started:
+### Business Intelligence | Marketing Analytics | Analytical Strategy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Business Intelligence graduate with six years of professional experience in marketing, management, and sales. My background combines commercial experience with technical expertise in data analytics, machine learning, and business strategy.
+
+I enjoy investigating complex business problems, identifying meaningful patterns, and translating analytical findings into practical recommendations that support informed decision-making.
+
+## Areas of Focus
+
+- Business Intelligence and Strategic Analytics
+- Marketing Analytics and Consumer Insights
+- Predictive Modeling and Machine Learning
+- E-commerce and Retail Analytics
+- Statistical Analysis and Data Visualization
+- Responsible AI and Business Applications
+
+## Technical Skills
+
+| Category | Tools and Methods |
+| --- | --- |
+| Programming & Databases | Python, SQL, Oracle APEX |
+| Data Analysis | pandas, NumPy, Excel, Google Sheets |
+| Machine Learning | scikit-learn, LightGBM, Regression, Classification |
+| Visualization | Matplotlib, Seaborn, Streamlit |
+| Marketing Technology | Google Analytics, Google Tag Manager, Google Ads, Google Search Console |
+| Business Platforms | Shopify, Salesforce, Mailchimp |
+
+## Selected Projects
+
+| Project | Focus |
+| --- | --- |
+| [Healthcare Employee Attrition Prediction](https://github.com/india-ehrhardt/employee-attrition-prediction) | Predictive analytics, workforce strategy, and responsible AI |
+| [Retail Sales Forecasting](https://github.com/india-ehrhardt/rossman-sales-forecasting) | Sales forecasting, retail analytics, and business planning |
+| [Medical Cost Analysis](https://github.com/india-ehrhardt/medical-cost-analysis) | Healthcare analytics, regression, and feature selection |
+| [Credit Risk Analysis](https://github.com/india-ehrhardt/credit-risk-association-rule-mining) | Association rule mining and risk assessment |
+
+## Education
+
+**Bachelor of Science in Business Intelligence**
+
+Metropolitan State University of Denver | December 2026
+
+## Connect with Me
+
+[Professional Portfolio](https://india-ehrhardt.github.io/) | [LinkedIn](https://www.linkedin.com/in/india-ehrhardt-b7545a290/)
