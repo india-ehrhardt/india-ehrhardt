@@ -22,10 +22,12 @@ I enjoy investigating complex business problems, identifying meaningful patterns
 | --- | --- |
 | Programming & Databases | Python, SQL, Oracle APEX |
 | Data Analysis | pandas, NumPy, Excel, Google Sheets |
-| Machine Learning | scikit-learn, LightGBM, Regression, Classification |
+| Machine Learning | scikit-learn, Linear Regression, Logistic Regression, Random Forest, Decision Trees |
+| Statistical Analysis | Hypothesis Testing, Correlation Analysis, Feature Selection, Model Evaluation |
 | Visualization | Matplotlib, Seaborn, Streamlit |
 | Marketing Technology | Google Analytics, Google Tag Manager, Google Ads, Google Search Console |
 | Business Platforms | Shopify, Salesforce, Mailchimp |
+
 
 ## Selected Projects
 
