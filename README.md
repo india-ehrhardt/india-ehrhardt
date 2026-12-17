@@ -3,9 +3,12 @@
 
 ### Business Intelligence | Marketing Analytics | Analytical Strategy
 
-I am a Business Intelligence graduate with six years of professional experience in marketing, management, and sales. My background combines commercial experience with technical expertise in data analytics, machine learning, and business strategy.
+I am a business professional with six years of experience in marketing, management, and sales, and a Bachelor of Science in Business Intelligence from Metropolitan State University of Denver's AACSB-accredited College of Business.
 
-I enjoy investigating complex business problems, identifying meaningful patterns, and translating analytical findings into practical recommendations that support informed decision-making.
+I combine commercial experience with technical training in data analytics, statistical analysis, and machine learning to investigate business problems and develop evidence-based recommendations.
+
+I enjoy identifying meaningful patterns, understanding consumer behavior, and translating complex analytical findings into practical strategies that support informed business decisions.
+
 
 ## Areas of Focus
 
