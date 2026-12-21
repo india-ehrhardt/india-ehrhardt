@@ -1,9 +1,8 @@
-
 # Hi, I'm India Ehrhardt
 
 ### Business Intelligence | Marketing Analytics | Analytical Strategy
 
-I am a business professional with six years of experience in marketing, management, and sales, and a Bachelor of Science in Business Intelligence from Metropolitan State University of Denver's AACSB-accredited College of Business.
+I am a business professional with more than six years of experience in e-commerce, marketing, sales, and management, and a Bachelor of Science in Business Intelligence from Metropolitan State University of Denver's AACSB-accredited College of Business.
 
 I combine commercial experience with technical training in data analytics, statistical analysis, and machine learning to investigate business problems and develop evidence-based recommendations.
 
@@ -29,7 +28,7 @@ I enjoy identifying meaningful patterns, understanding consumer behavior, and tr
 | Statistical Analysis | Hypothesis Testing, Correlation Analysis, Feature Selection, Model Evaluation |
 | Visualization | Matplotlib, Seaborn, Streamlit |
 | Marketing Technology | Google Analytics, Google Tag Manager, Google Ads, Google Search Console |
-| Business Platforms | Shopify, Salesforce, Mailchimp |
+| Business Platforms | Shopify, WordPress, Omnisend, Square, Salesforce (email campaigns) |
 
 
 ## Selected Projects
@@ -50,3 +49,4 @@ Metropolitan State University of Denver | December 2026
 ## Connect with Me
 
 [Professional Portfolio](https://india-ehrhardt.github.io/) | [LinkedIn](https://www.linkedin.com/in/india-ehrhardt-b7545a290/)
+
